@@ -129,7 +129,7 @@ LABEL="baseline"#"bs_$BATCH_SIZE-lr_$LEARNING_RATE-opt_$OPTIMIZER"
 ```
 
 #### [Windows users] 
-Open `sh/retrain.bat`  You should see several parameters you can pass the retraining script. 
+Open `sh/retrain.bat`  You should see several parameters you can pass the retraining script. `REM` command starts the comment. `SET VARIABLE=VALUE` is used to set `VARIABLE` with the `VALUE`.
 ```
 REM 224, 192, 160 or 128
 SET IMAGE_SIZE=224
