@@ -1,4 +1,4 @@
-Original wiki page copied from https://github.com/ividal/TransferLearning/wiki. Content modified to reflect changes introduced in this repository with reference to the original one. 
+**Original wiki page copied from https://github.com/ividal/TransferLearning/wiki. Content modified to reflect changes introduced in this repository with reference to the original one.** 
 
 # Welcome to the Transfer Learning 101 workshop.
 
